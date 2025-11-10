@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start Emulator and Run App",
+      "type": "shell",
+      "command": "adb start-server && flutter emulators --launch Pixel_5 && flutter run",
+      "problemMatcher": []
+    }
+  ]
+}
